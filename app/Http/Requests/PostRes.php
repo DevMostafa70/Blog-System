@@ -32,9 +32,9 @@ class PostRes extends FormRequest
     public function messages()
     {
          return [
-            'title.required'=>'حقل  مطلوب',
-             'content.required'=>'حقل  مطلوب',
-              'author.required'=>'حقل  مطلوب'
+            'title.required'=>'The title field is required.',
+             'content.required'=>'The content field is required.',
+              'author.required'=>'The author field is required.'
         ];
     }
 }

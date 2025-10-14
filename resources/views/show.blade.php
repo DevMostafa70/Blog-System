@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
-    <title>عرض المقال</title>
+    <title>View Article</title>
     <style>
         body {
             font-family: Arial, sans-serif;
-            direction: rtl;
-            text-align: right;
+            direction: ltr;
+            text-align: left;
             padding: 40px;
             background-color: #f5f5f5;
         }
@@ -59,29 +59,29 @@
 <body>
 
 <div class="container">
-    <h2>تفاصيل المقال</h2>
+    <h2>Article Details</h2>
 
     <div class="field">
-        <label>العنوان:</label>
+        <label>Title:</label>
         <p>{{ $data->title }}</p>
     </div>
 
     <div class="field">
-        <label>المحتوى:</label>
+        <label>Content:</label>
         <p>{{ $data->content }}</p>
     </div>
 
     <div class="field">
-        <label>الكاتب:</label>
+        <label>Author:</label>
         <p>{{ $data->author }}</p>
     </div>
 
     <div class="field">
-        <label>تاريخ الإضافة:</label>
+        <label>Created At:</label>
         <p>{{ $data->created_at->translatedFormat('Y/m/d - h:i A') }}</p>
     </div>
 
-    <a href="{{ route('post.index') }}" class="back-btn">⬅ الرجوع إلى القائمة</a>
+    <a href="{{ route('post.index') }}" class="back-btn">⬅ Back to List</a>
 </div>
 
 </body>
